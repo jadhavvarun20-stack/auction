@@ -1,0 +1,171 @@
+export interface Auction {
+  id: number;
+  image: string;
+  alt: string;
+  status: 'live' | 'scheduled';
+  category: 'sedan' | 'suv' | 'commercial' | 'luxury';
+  categoryLabel: string;
+  badge: string;
+  badgeVariant: 'default' | 'premium';
+  title: string;
+  subtitle: string;
+  km: string;
+  year: string;
+  city: string;
+  bids: number;
+  startingBid: string;
+  currentBid: string;
+  currentBidLabel: string;
+  reservedPrice: string;
+  endTime: string;
+  timerLabel: string;
+  actionLabel: string;
+  actionVariant: 'gold' | 'outline';
+}
+
+export const auctions: Auction[] = [
+  {
+    id: 1,
+    image: '/images/car1.svg',
+    alt: '2021 Honda City ZX',
+    status: 'live',
+    category: 'sedan',
+    categoryLabel: 'Sedan',
+    badge: 'Verified',
+    badgeVariant: 'default',
+    title: 'Honda City ZX',
+    subtitle: '2021 · Petrol · Automatic',
+    km: '32,000 km',
+    year: '2021',
+    city: 'Mumbai',
+    bids: 18,
+    startingBid: '₹7,50,000',
+    currentBid: '₹8,20,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹9,00,000',
+    endTime: '2026-03-18T14:00:00',
+    timerLabel: 'Ends in',
+    actionLabel: 'Place Bid',
+    actionVariant: 'gold',
+  },
+  {
+    id: 2,
+    image: '/images/car2.svg',
+    alt: '2020 Toyota Fortuner',
+    status: 'scheduled',
+    category: 'suv',
+    categoryLabel: 'SUV',
+    badge: 'Bank Repo',
+    badgeVariant: 'default',
+    title: 'Toyota Fortuner 4x4',
+    subtitle: '2020 · Diesel · Automatic',
+    km: '58,000 km',
+    year: '2020',
+    city: 'Delhi',
+    bids: 34,
+    startingBid: '₹22,00,000',
+    currentBid: '₹26,50,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹30,00,000',
+    endTime: '2026-03-19T10:00:00',
+    timerLabel: 'Starts in',
+    actionLabel: 'Register to Bid',
+    actionVariant: 'outline',
+  },
+  {
+    id: 3,
+    image: '/images/car3.svg',
+    alt: '2022 BMW 5 Series',
+    status: 'live',
+    category: 'luxury',
+    categoryLabel: 'Luxury',
+    badge: 'Premium',
+    badgeVariant: 'premium',
+    title: 'BMW 5 Series 530d',
+    subtitle: '2022 · Diesel · Automatic',
+    km: '18,000 km',
+    year: '2022',
+    city: 'Bangalore',
+    bids: 52,
+    startingBid: '₹38,00,000',
+    currentBid: '₹41,75,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹46,00,000',
+    endTime: '2026-03-17T20:30:00',
+    timerLabel: 'Ends in',
+    actionLabel: 'Place Bid',
+    actionVariant: 'gold',
+  },
+  {
+    id: 4,
+    image: '/images/car4.svg',
+    alt: '2019 Tata Ace',
+    status: 'scheduled',
+    category: 'commercial',
+    categoryLabel: 'Commercial',
+    badge: 'Verified',
+    badgeVariant: 'default',
+    title: 'Tata Ace Gold',
+    subtitle: '2019 · Diesel · Manual',
+    km: '75,000 km',
+    year: '2019',
+    city: 'Pune',
+    bids: 9,
+    startingBid: '₹2,80,000',
+    currentBid: '₹3,50,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹4,00,000',
+    endTime: '2026-03-20T09:00:00',
+    timerLabel: 'Starts in',
+    actionLabel: 'Register to Bid',
+    actionVariant: 'outline',
+  },
+  {
+    id: 5,
+    image: '/images/car5.svg',
+    alt: '2023 Hyundai Verna',
+    status: 'live',
+    category: 'sedan',
+    categoryLabel: 'Sedan',
+    badge: 'Dealer',
+    badgeVariant: 'default',
+    title: 'Hyundai Verna SX',
+    subtitle: '2023 · Petrol · Automatic',
+    km: '12,500 km',
+    year: '2023',
+    city: 'Chennai',
+    bids: 27,
+    startingBid: '₹10,50,000',
+    currentBid: '₹11,20,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹12,50,000',
+    endTime: '2026-03-17T22:00:00',
+    timerLabel: 'Ends in',
+    actionLabel: 'Place Bid',
+    actionVariant: 'gold',
+  },
+  {
+    id: 6,
+    image: '/images/car6.svg',
+    alt: '2021 Mahindra XUV700',
+    status: 'scheduled',
+    category: 'suv',
+    categoryLabel: 'SUV',
+    badge: 'Verified',
+    badgeVariant: 'default',
+    title: 'Mahindra XUV700 AX7',
+    subtitle: '2021 · Diesel · Automatic',
+    km: '41,000 km',
+    year: '2021',
+    city: 'Hyderabad',
+    bids: 41,
+    startingBid: '₹15,50,000',
+    currentBid: '₹19,00,000',
+    currentBidLabel: 'Current Price',
+    reservedPrice: '₹22,00,000',
+    endTime: '2026-03-21T11:00:00',
+    timerLabel: 'Starts in',
+    actionLabel: 'Register to Bid',
+    actionVariant: 'outline',
+  },
+];

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" fill="none">
+  <!-- Ground shadow -->
+  <ellipse cx="350" cy="370" rx="280" ry="28" fill="rgba(0,0,0,0.07)"/>
+
+  <!-- Road surface -->
+  <rect x="30" y="348" width="640" height="18" rx="9" fill="#e8e2d6"/>
+
+  <!-- Car body main -->
+  <path d="M100 290 Q120 240 180 220 L260 200 Q310 185 370 185 L490 185 Q540 190 570 215 L620 250 L630 290 Z" fill="#ffffff" stroke="#ddd" stroke-width="1.5"/>
+
+  <!-- Car roof -->
+  <path d="M200 220 Q230 175 270 168 L390 162 Q440 162 475 178 L510 200 L200 200 Z" fill="#f0ece4" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Windshield -->
+  <path d="M215 198 Q240 172 275 166 L385 162 Q425 162 455 175 L500 198 Z" fill="rgba(147,210,255,0.35)" stroke="#ccc" stroke-width="1"/>
+
+  <!-- Rear window -->
+  <path d="M200 198 Q215 175 235 170 L280 166 L270 198 Z" fill="rgba(147,210,255,0.25)" stroke="#ccc" stroke-width="0.8"/>
+
+  <!-- Door panels -->
+  <line x1="330" y1="200" x2="315" y2="285" stroke="#ddd" stroke-width="1.5"/>
+  <line x1="430" y1="200" x2="455" y2="288" stroke="#ddd" stroke-width="1.5"/>
+
+  <!-- Door handles -->
+  <rect x="345" y="248" width="22" height="5" rx="2.5" fill="#c8a44a" opacity="0.8"/>
+  <rect x="450" y="248" width="22" height="5" rx="2.5" fill="#c8a44a" opacity="0.8"/>
+
+  <!-- Car side stripe -->
+  <path d="M155 285 L620 285" stroke="rgba(212,160,23,0.25)" stroke-width="1.5"/>
+
+  <!-- Front bumper -->
+  <path d="M95 292 Q90 310 100 325 L140 330 L130 292 Z" fill="#ece8e0" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Rear bumper -->
+  <path d="M600 292 Q615 310 610 325 L575 330 L580 292 Z" fill="#ece8e0" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Headlight left -->
+  <ellipse cx="108" cy="268" rx="16" ry="10" fill="rgba(255,240,180,0.6)" stroke="#d4a017" stroke-width="1.5"/>
+  <ellipse cx="108" cy="268" rx="9" ry="6" fill="rgba(255,220,80,0.8)"/>
+
+  <!-- Taillight right -->
+  <rect x="598" y="255" width="20" height="30" rx="4" fill="rgba(255,80,60,0.5)" stroke="#e05540" stroke-width="1.5"/>
+  <rect x="602" y="259" width="12" height="22" rx="3" fill="rgba(255,100,80,0.7)"/>
+
+  <!-- Front wheel -->
+  <circle cx="195" cy="340" r="46" fill="#2a2a2a"/>
+  <circle cx="195" cy="340" r="36" fill="#3a3a3a"/>
+  <circle cx="195" cy="340" r="26" fill="#e8e2d6"/>
+  <circle cx="195" cy="340" r="20" fill="#c8a44a" opacity="0.9"/>
+  <circle cx="195" cy="340" r="10" fill="#2a2a2a"/>
+  <!-- Spokes front -->
+  <line x1="195" y1="320" x2="195" y2="360" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="175" y1="340" x2="215" y2="340" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="181" y1="326" x2="209" y2="354" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="209" y1="326" x2="181" y2="354" stroke="#2a2a2a" stroke-width="3"/>
+
+  <!-- Rear wheel -->
+  <circle cx="520" cy="340" r="46" fill="#2a2a2a"/>
+  <circle cx="520" cy="340" r="36" fill="#3a3a3a"/>
+  <circle cx="520" cy="340" r="26" fill="#e8e2d6"/>
+  <circle cx="520" cy="340" r="20" fill="#c8a44a" opacity="0.9"/>
+  <circle cx="520" cy="340" r="10" fill="#2a2a2a"/>
+  <!-- Spokes rear -->
+  <line x1="520" y1="320" x2="520" y2="360" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="500" y1="340" x2="540" y2="340" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="506" y1="326" x2="534" y2="354" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="534" y1="326" x2="506" y2="354" stroke="#2a2a2a" stroke-width="3"/>
+
+  <!-- Gold accent stripe on body -->
+  <path d="M160 268 L595 268" stroke="#d4a017" stroke-width="2.5" opacity="0.6"/>
+
+  <!-- Floating badge top right -->
+  <rect x="540" y="60" width="140" height="56" rx="14" fill="white" stroke="rgba(212,160,23,0.3)" stroke-width="1.5" filter="drop-shadow(0 4px 16px rgba(0,0,0,0.08))"/>
+  <text x="575" y="82" font-family="Inter,sans-serif" font-size="9" fill="#888" font-weight="600" letter-spacing="1">VERIFIED</text>
+  <text x="553" y="102" font-family="Inter,sans-serif" font-size="18" fill="#d4a017" font-weight="800">₹4.2L</text>
+  <text x="595" y="102" font-family="Inter,sans-serif" font-size="9" fill="#888" font-weight="500"> start</text>
+
+  <!-- Floating live badge -->
+  <rect x="30" y="90" width="120" height="50" rx="12" fill="white" stroke="rgba(212,160,23,0.3)" stroke-width="1.5" filter="drop-shadow(0 4px 16px rgba(0,0,0,0.08))"/>
+  <circle cx="50" cy="115" r="5" fill="#ef4444"/>
+  <text x="62" y="119" font-family="Inter,sans-serif" font-size="10" fill="#ef4444" font-weight="700">LIVE NOW</text>
+  <text x="42" y="132" font-family="Inter,sans-serif" font-size="9" fill="#888">48 active bids</text>
+
+  <!-- Floating timer badge -->
+  <rect x="560" y="160" width="120" height="50" rx="12" fill="white" stroke="rgba(212,160,23,0.3)" stroke-width="1.5" filter="drop-shadow(0 4px 16px rgba(0,0,0,0.08))"/>
+  <text x="577" y="182" font-family="Inter,sans-serif" font-size="9" fill="#888" font-weight="600">ENDS IN</text>
+  <text x="572" y="200" font-family="Inter,sans-serif" font-size="15" fill="#1a1a1a" font-weight="800">2h 34m</text>
+
+  <!-- Sparkle dots -->
+  <circle cx="350" cy="80" r="4" fill="#d4a017" opacity="0.5"/>
+  <circle cx="370" cy="55" r="2.5" fill="#d4a017" opacity="0.3"/>
+  <circle cx="330" cy="65" r="2" fill="#d4a017" opacity="0.4"/>
+  <circle cx="80" cy="200" r="3" fill="#d4a017" opacity="0.35"/>
+  <circle cx="65" cy="175" r="2" fill="#d4a017" opacity="0.25"/>
+</svg>
